@@ -1,1 +1,3 @@
 netstat -anp | find ":80"
+
+* CMD powershell -command `...
