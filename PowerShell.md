@@ -6,7 +6,11 @@
 * echo ' * New * ' > c:\data\file3.txt
 
 
-> $file = ""`
-> Get-content $file`
-> [xml]$config = Get-Content $file`
+> $file = ""
+>
+> Get-content $file
+>
+> [xml]$config = Get-Content $file
+>
 > $config.configuration.connectionStrings.add | where {$_.name -eq 'DefaultConnection'}`
+>
