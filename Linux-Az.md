@@ -1,2 +1,2 @@
-* If command fails do not stop CI with error:
+* If command fails do not stop CI with error, log "done" or "error" and continue:
 > az resource invoke-action --action "triggers/.../start" --name "" --resource-group "" --resource-type "" --api-version "" > && \ echo "done" || \ echo "error"
