@@ -14,3 +14,5 @@
 >
 > $config.configuration.connectionStrings.add | where {$_.name -eq 'DefaultConnection'}`
 >
+
+* add-content -path 'c:\windows\system32\drivers\etc\hosts' -value 'port domain'
