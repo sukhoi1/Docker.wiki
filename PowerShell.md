@@ -16,3 +16,5 @@
 >
 
 * add-content -path 'c:\windows\system32\drivers\etc\hosts' -value 'port domain'
+
+* get-eventlog -logname application -source mssql* -newest 5 | format-table timewritten,message
