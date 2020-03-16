@@ -5,3 +5,4 @@ netstat -anp | find ":80"
 * CMD powershell -command `...
 * dotnet --version
 * cmd --version
+* pwsh.exe --version
