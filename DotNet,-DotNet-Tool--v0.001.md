@@ -4,7 +4,7 @@ The **dotnet tool install** command provides a way for you to install .NET Core 
 > dotnet tool install --global PowerShell --version 6.2.4
 
 ***
-Are the Command Prompt and MS-DOS the same thing? No. [link](https://superuser.com/questions/451432/are-the-command-prompt-and-ms-dos-the-same-thing)
+Are the Command Prompt and MS-DOS 'commands' the same thing? [link](https://superuser.com/questions/451432/are-the-command-prompt-and-ms-dos-the-same-thing)
 
 ***
 * Dotnet restore
