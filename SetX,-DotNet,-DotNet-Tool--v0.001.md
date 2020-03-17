@@ -1,5 +1,5 @@
 ### SetX
-https://ss64.com/nt/setx.html
+https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/setx
 
 ***
 ### DotNet Tool
