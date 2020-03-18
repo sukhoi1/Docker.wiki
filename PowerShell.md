@@ -2,6 +2,10 @@
 * ps
 * dir
 * $host.version or $PSVersionTable.PSVersion
+* echo 'text' > tmp.txt (rewrite text)
+* echo 'text' >> tmp.txt (append text)
+
+* curl (?)
 
 # Powershell
 ### Ctrl + Space - show file/folder hint;
