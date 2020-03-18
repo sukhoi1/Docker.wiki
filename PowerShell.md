@@ -1,6 +1,7 @@
 * ls
 * ps
 * dir
+* $host.version or $PSVersionTable.PSVersion
 
 # Powershell
 ### Ctrl + Space - show file/folder hint;
