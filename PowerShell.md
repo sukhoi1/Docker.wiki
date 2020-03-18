@@ -1,4 +1,6 @@
 # Powershell
+### Ctrl + Space
+
 * **Run multiple scripts:** write-output 'This is an interactive container'; write-output 'This is an interactive container'
 
 * Set-ExecutionPolicy RemoteSigned
