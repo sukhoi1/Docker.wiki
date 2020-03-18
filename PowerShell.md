@@ -1,5 +1,5 @@
 # Powershell
-### Ctrl + Space
+### Ctrl + Space - show file/folder hint;
 
 * **Run multiple scripts:** write-output 'This is an interactive container'; write-output 'This is an interactive container'
 
