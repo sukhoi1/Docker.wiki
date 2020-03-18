@@ -1,3 +1,7 @@
+* ls
+* ps
+* dir
+
 # Powershell
 ### Ctrl + Space - show file/folder hint;
 
