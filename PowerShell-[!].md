@@ -4,6 +4,8 @@
 * $host.version or $PSVersionTable.PSVersion
 * echo 'text' > tmp.txt (rewrite text)
 * echo 'text' >> tmp.txt (append text)
+* echo 'text' > tmp.txt (creates a new file if not exists)
+* cat file1.txt (output file content)
 
 * curl (?)
 
